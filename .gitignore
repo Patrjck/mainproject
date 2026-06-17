@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model directories (too large for git)
+e5-base/
+rut5-finetuned/
+
+# Generated files
+clean_text.txt
+sentences.txt
+importance.txt
+results.txt
+results_with_distractors.txt
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
